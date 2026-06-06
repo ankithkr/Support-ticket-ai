@@ -1,0 +1,17 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+.pytest_cache
+.coverage
+
+.git
+.gitignore
+
+.env
+
+.vscode
+.idea
+
+tickets.db
